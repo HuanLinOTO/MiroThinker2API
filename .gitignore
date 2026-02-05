@@ -1,0 +1,32 @@
+# Build artifacts
+/target/
+
+# IDE
+/.idea/
+/.vscode/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Python (legacy)
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+*.py
+
+# Logs
+*.log
+
+# Environment
+.env
+.env.local
+
+# Test files
+test_*.py
+debug_*.py
+render_example.py
